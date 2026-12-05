@@ -1,5 +1,9 @@
 # Starfall Survey
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/IPuDong/space-exploration-game/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/IPuDong/space-exploration-game/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 A complete, original 2D space exploration game that plays offline in a desktop
 browser from its own static files. No network requests, no libraries — just
 canvas, keyboard and mouse.
@@ -55,5 +59,5 @@ to `/output` and writes `/output/dossier.json` with `buildDossier` from
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Built for make.fun's **Make the best space exploration game** bounty as an
+Built for [make.fun's **Make the best space exploration game** bounty](https://make.fun/bounty/best-space-exploration-game-20261204-1200) as an
 original entry. License: MIT.
